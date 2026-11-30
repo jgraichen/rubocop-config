@@ -27,6 +27,6 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'rubocop-capybara', '~> 3.1.0'
   spec.add_dependency 'rubocop-factory_bot', '~> 2.28.0'
   spec.add_dependency 'rubocop-performance', '~> 1.27.0'
-  spec.add_dependency 'rubocop-rspec', '~> 3.10.2'
+  spec.add_dependency 'rubocop-rspec', '~> 3.11.0'
   spec.add_dependency 'rubocop-rspec_rails', '~> 2.33.0'
 end
